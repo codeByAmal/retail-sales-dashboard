@@ -1,0 +1,9 @@
+StoreID,StoreName,Region,City,Manager,OpenDate
+S01,Harbour Point,North,Seattle,Ava Thompson,2019-03-12
+S02,Riverside Galleria,North,Portland,Noah Patel,2020-07-01
+S03,Midtown Exchange,East,Boston,Mia Rodriguez,2018-11-20
+S04,Liberty Square,East,Philadelphia,Liam Chen,2021-02-15
+S05,Bayfront Plaza,West,San Francisco,Sofia Nguyen,2017-05-08
+S06,Sunset Commons,West,Los Angeles,Ethan Brooks,2019-09-30
+S07,Lakeshore Market,South,Austin,Isabella Grant,2022-01-10
+S08,Peachtree Center,South,Atlanta,Mason Rivera,2020-04-22

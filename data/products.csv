@@ -1,0 +1,16 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P01,Aero Wireless Mouse,Accessories,39.99,18.5
+P02,Pulse Mechanical Keyboard,Accessories,89.99,46.0
+P03,"Vista 27"" Monitor",Electronics,279.99,178.0
+P04,Nimbus Laptop Stand,Accessories,54.99,24.75
+P05,Orbit USB-C Hub,Accessories,64.99,31.2
+P06,Stratus Noise-Cancelling Headphones,Electronics,229.99,131.5
+P07,Granite Ergonomic Chair,Furniture,349.99,214.0
+P08,Loft Standing Desk,Furniture,499.99,312.0
+P09,Haven Desk Lamp,Home Office,44.99,19.8
+P10,Cove Cable Organiser,Home Office,19.99,7.25
+P11,Meridian Webcam 1080p,Electronics,79.99,41.0
+P12,Atlas Laptop Sleeve,Accessories,34.99,14.1
+P13,Beacon Bluetooth Speaker,Electronics,99.99,52.4
+P14,Summit Filing Cabinet,Furniture,189.99,118.0
+P15,"Harbor Whiteboard 48""",Home Office,129.99,71.0
